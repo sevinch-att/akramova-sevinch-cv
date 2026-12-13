@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -9,7 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --card-bg: rgba(255, 255, 255, 0.88);
+      --card-bg: rgba(255, 255, 255, 0.9);
       --primary: #e11d74;
       --primary-light: #fbcfe8;
       --primary-dark: #9d174d;
@@ -169,4 +168,286 @@
     .btn-primary {
       background: linear-gradient(135deg, #ec4899, #db2777);
       color: #fff;
-      text-
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 6px 18px rgba(219, 39, 119, 0.28);
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--primary-dark);
+      border: 1.5px solid var(--primary-light);
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+
+    .section-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 18px;
+    }
+
+    .edu-box {
+      border-left: 4px solid var(--primary);
+      padding-left: 16px;
+    }
+
+    .edu-box h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .edu-meta {
+      font-size: 0.85rem;
+      color: var(--primary);
+      font-weight: 600;
+      margin: 4px 0;
+    }
+
+    .edu-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-pill {
+      background: #fff;
+      border: 1px solid var(--primary-light);
+      color: var(--primary-dark);
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+
+    .project-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-item h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .project-item p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .tech-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tech-tags span {
+      background: #fdf2f8;
+      color: var(--primary-dark);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .project-link {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .hero-card h1 { font-size: 1.5rem; }
+      .section-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="sakura-canvas"></canvas>
+
+  <div class="container">
+    <header class="top-bar">
+      <div class="brand-badge">
+        <span>🌸 Akramova Sevinchbonu</span>
+        <span class="att-tag">ATT</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#talim">Ta'lim</a>
+        <a href="#konikmalar">Ko'nikmalar</a>
+        <a href="#loyihalar">Loyihalar</a>
+        <a href="https://lumiseva-uz.vercel.app/" target="_blank">Lumiseva Platformasi ↗</a>
+      </nav>
+    </header>
+
+    <section class="hero-card">
+      <div class="avatar-circle">AS</div>
+      <h1>Akramova Sevinchbonu</h1>
+      <div class="subtitle">Web Dasturchi &amp; Ma'lumotlar Bazasi Mutaxassisi | ATT Yo'nalishi</div>
+      <p class="bio">
+        Andijon davlat universiteti Sun'iy intellekt texnologiyalari fakulteti, Axborot tizimlari va texnologiyalari (ATT) yo'nalishi 2-bosqich talabasi. Zamonaviy veb-ilovalar, bulutli ma'lumotlar bazalari, xosting platformalari va ta'limiy interaktiv loyihalar yarataman.
+      </p>
+      <div class="cta-group">
+        <a href="https://lumiseva-uz.vercel.app/" target="_blank" class="btn-primary">🌐 Lumiseva Platformasiga o'tish</a>
+        <button onclick="window.print()" class="btn-outline">📄 PDF / Chop etish</button>
+      </div>
+    </section>
+
+    <section class="section-card" id="talim">
+      <h2 class="section-title">🎓 Ta'lim</h2>
+      <div class="edu-box">
+        <h3>Andijon davlat universiteti</h3>
+        <div class="edu-meta">Sun'iy intellekt texnologiyalari fakulteti • Axborot tizimlari va texnologiyalari (ATT) • 2-bosqich</div>
+        <p class="edu-desc">
+          Ma'lumotlar bazasini boshqarish tizimlari (MySQL, TiDB, Firebase), Kompyuter tarmoqlari (Cisco Packet Tracer) va Veb-dasturlash.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-card" id="konikmalar">
+      <h2 class="section-title">💻 Texnik Ko'nikmalar</h2>
+      <div class="skills-grid">
+        <div class="skill-pill">HTML5 &amp; CSS3</div>
+        <div class="skill-pill">JavaScript</div>
+        <div class="skill-pill">MySQL &amp; TiDB</div>
+        <div class="skill-pill">Firebase Firestore &amp; RTDB</div>
+        <div class="skill-pill">GitHub, Vercel &amp; Netlify</div>
+        <div class="skill-pill">Cisco Packet Tracer</div>
+      </div>
+    </section>
+
+    <section class="section-card" id="loyihalar">
+      <h2 class="section-title">🚀 Loyihalar</h2>
+      <div class="projects-grid">
+        <div class="project-item">
+          <div>
+            <h3>Lumiseva / MyHost.uz</h3>
+            <p>HTML kodlarni yuklab, jonli havola yaratish va fikr qoldirish imkonini beruvchi veb-xosting platformasi.</p>
+            <div class="tech-tags"><span>HTML/CSS/JS</span><span>Firebase</span><span>TiDB</span></div>
+          </div>
+          <a href="https://lumiseva-uz.vercel.app/" target="_blank" class="project-link">Ochish →</a>
+        </div>
+        <div class="project-item">
+          <div>
+            <h3>Web Cisco Packet Tracer</h3>
+            <p>Smartfon brauzerida tarmoq topologiyalari, router/switch va IP sozlamalarini sinash simulyatori.</p>
+            <div class="tech-tags"><span>JavaScript</span><span>Mobile UI</span><span>Networks</span></div>
+          </div>
+          <a href="https://lumiseva-uz.vercel.app/" target="_blank" class="project-link">Batafsil →</a>
+        </div>
+        <div class="project-item">
+          <div>
+            <h3>AI SQL Code Editor &amp; MySQL Quiz</h3>
+            <p>ATT yo'nalishi uchun SQL muharriri, jadval quruvchisi hamda bosqichli MySQL savol va tez yozish o'yini.</p>
+            <div class="tech-tags"><span>SQL</span><span>Firebase RTDB</span><span>MySQL</span></div>
+          </div>
+          <a href="https://mysql-demo-sevinch-att.netlify.app/" target="_blank" class="project-link">Demo →</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 <strong>Akramova Sevinchbonu (ATT)</strong> — Lumiseva platformasi bilan bog'langan.
+    </footer>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('sakura-canvas');
+    const ctx = canvas.getContext('2d');
+    let petals = [];
+    function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    window.addEventListener('resize', resize);
+    resize();
+    class Petal {
+      constructor() { this.reset(); }
+      reset() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * -canvas.height;
+        this.size = Math.random() * 7 + 5;
+        this.speedY = Math.random() * 1.1 + 0.5;
+        this.speedX = Math.random() * 0.8 - 0.4;
+        this.angle = Math.random() * Math.PI * 2;
+        this.spin = Math.random() * 0.02 - 0.01;
+        this.opacity = Math.random() * 0.45 + 0.25;
+      }
+      update() {
+        this.y += this.speedY;
+        this.x += this.speedX + Math.sin(this.angle) * 0.4;
+        this.angle += this.spin;
+        if (this.y > canvas.height + 10) this.reset();
+      }
+      draw() {
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.angle);
+        ctx.fillStyle = `rgba(244, 114, 182, ${this.opacity})`;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, this.size, this.size * 0.6, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+    for (let i = 0; i < 25; i++) petals.push(new Petal());
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      petals.forEach(p => { p.update(); p.draw(); });
+      requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
+</body>
+</html>
